@@ -18,4 +18,4 @@ The images in `docs/images/` are captures of the running plugin in a test vault,
 node scripts/screenshots.mjs 9222 "fixtures/hide-ui/long-note-with-properties.md"
 ```
 
-The script opens the note in reading view, captures the window at 1100 × 700 with the plugin off and on, and the settings tab, then puts the colour scheme, the window size and the plugin back as they were. It needs Node 22 or later and saves nothing in the vault. Look at the images before committing them.
+The script opens the note in reading view, captures the window at 1100 × 700 with the plugin off and on, and the settings tab, then puts the colour scheme, the window size and the plugin back as they were. The note stays open and the sidebars stay as the script set them. It needs Node 22.18 or later. Look at the images before committing them.

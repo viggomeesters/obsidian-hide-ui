@@ -4,7 +4,7 @@
 //
 // Obsidian must run with --remote-debugging-port=<port>, with this plugin
 // installed in the open vault. The script switches the plugin and the colour
-// scheme for the captures and puts both back; it saves nothing in the vault.
+// scheme for the captures and puts both back; the note it opened stays open.
 import { writeFileSync } from "node:fs";
 
 const [port, notePath] = process.argv.slice(2);
@@ -61,6 +61,8 @@ const state = JSON.parse(
 		const file = app.vault.getAbstractFileByPath(${JSON.stringify(notePath)});
 		if (!file) throw new Error("note not found in this vault");
 		if (!app.plugins.manifests["hide-ui"]) throw new Error("Hide UI is not installed in this vault");
+		const explorer = app.workspace.getLeavesOfType("file-explorer")[0];
+		if (!explorer) throw new Error("the file explorer is not open in this vault");
 		const before = {
 			scheme: app.vault.getConfig("theme"),
 			enabled: !!app.plugins.plugins["hide-ui"],
@@ -75,7 +77,7 @@ const state = JSON.parse(
 		await leaf.setViewState(view);
 		app.workspace.leftSplit.expand();
 		app.workspace.rightSplit.collapse();
-		await app.workspace.revealLeaf(app.workspace.getLeavesOfType("file-explorer")[0]);
+		await app.workspace.revealLeaf(explorer);
 		await sleep(1500);
 		return JSON.stringify(before);`),
 );

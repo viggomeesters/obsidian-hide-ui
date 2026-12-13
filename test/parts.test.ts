@@ -29,6 +29,11 @@ test("every rule in styles.css only applies under a class the plugin sets", () =
 	}
 });
 
+test("styles.css hides without !important and without :has", () => {
+	assert.doesNotMatch(css, /!important/);
+	assert.doesNotMatch(css, /:has\(/);
+});
+
 test("all seven parts are hidden by default", () => {
 	assert.deepEqual(Object.values(DEFAULT_SETTINGS), Array(7).fill(true));
 	assert.deepEqual(readSettings(null), DEFAULT_SETTINGS);

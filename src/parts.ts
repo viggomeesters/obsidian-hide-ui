@@ -20,7 +20,7 @@ export const PARTS = [
 		key: "fileExplorerButtons",
 		cls: "hide-ui-file-explorer-buttons",
 		name: "File explorer buttons",
-		desc: "Hide the row of buttons above the file list: new note, new folder, sort and collapse.",
+		desc: "Hide the row of buttons above the file list, such as new note, new folder and sort.",
 	},
 	{
 		key: "searchSuggestions",
@@ -32,7 +32,7 @@ export const PARTS = [
 		key: "searchCounts",
 		cls: "hide-ui-search-counts",
 		name: "Search match counts",
-		desc: "Hide the number of matches next to each file in search results, backlinks and outgoing links.",
+		desc: "Hide the match counts in search results, backlinks and outgoing links.",
 	},
 	{
 		key: "instructions",

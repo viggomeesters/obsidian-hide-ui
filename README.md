@@ -32,9 +32,9 @@ You know your way around Obsidian and some parts of the window only take up room
 | --- | --- |
 | Status bar | The bar in the bottom right corner, including what other plugins show there |
 | Scrollbars | All scrollbars |
-| File explorer buttons | The row above the file list: new note, new folder, sort, collapse |
+| File explorer buttons | The row of buttons above the file list, such as new note, new folder and sort |
 | Search suggestions | The list of search options and recent searches under a search field |
-| Search match counts | The number of matches next to each file in search results, backlinks and outgoing links |
+| Search match counts | The match counts in search results, backlinks and outgoing links: per file and in the pane headings |
 | Instructions | The key hints under the quick switcher and other prompts |
 | Properties in reading view | The properties at the top of a note in reading view; they stay while editing |
 
@@ -46,7 +46,7 @@ You know your way around Obsidian and some parts of the window only take up room
 
 ## Under the hood
 
-Each switch puts one class on the page, and one CSS rule per class does the hiding. The plugin never touches the elements themselves, so there is nothing to keep in sync and nothing to clean up.
+Each switch puts one class on the page, and the CSS rule for that class does the hiding. The plugin never touches the elements themselves, so there is nothing to keep in sync and nothing to clean up.
 
 - [How it works, and what each switch matches](docs/how-it-works.md)
 - [Development and screenshots](CONTRIBUTING.md)

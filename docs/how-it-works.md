@@ -16,13 +16,13 @@ The plugin does three things:
 2. For each part it adds or removes one class on the `body` of the main window. Obsidian copies the classes of that body to its other windows (a note in its own window, the settings window), so they follow along.
 3. On unload it removes the seven classes. Obsidian removes `styles.css` itself.
 
-All hiding is in [`styles.css`](../styles.css): one rule per class, each starting with `body.hide-ui-…`, so a rule can only apply while its switch is on. There is no `!important`; the rules win on specificity alone.
+All hiding is in [`styles.css`](../styles.css): the rules for each class, every selector starting with `body.hide-ui-…`, so a rule can only apply while its switch is on. There is no `!important`; the rules win on specificity alone.
 
 ## Scope of each rule
 
 - **File explorer buttons** only matches the file explorer. The button rows of search, bookmarks, tags, outline and backlinks stay.
-- **Search match counts** leaves the tag counts in the tags pane alone.
-- **Properties in reading view** leaves the properties in live preview and source mode alone. If *Settings → Editor → Properties in document* is already *Hidden*, the switch changes nothing.
+- **Search match counts** hides the count next to each file and the totals in the headings of the backlinks and outgoing links panes, also for backlinks shown in the document. It leaves the tag counts in the tags pane alone.
+- **Properties in reading view** matches every rendered view of a note, so also a note embedded in another note in reading view. It leaves the properties in live preview and source mode alone. If *Settings → Editor → Properties in document* is already *Hidden*, the switch changes nothing.
 - **Search suggestions** applies to every field that opens that list: the search view, and the filter and group fields of the graph view.
 - **Scrollbars** applies everywhere, including menus, modals and the settings.
 - **Instructions** matches what a prompt shows under its results. In Obsidian 1.15 the command palette shows none; the quick switcher does.
