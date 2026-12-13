@@ -1,0 +1,50 @@
+/*
+ * One rule per part. The plugin puts the class on the body while the part's
+ * setting is on; nothing else is needed to hide it or to bring it back.
+ */
+
+/* Status bar */
+body.hide-ui-status-bar .status-bar {
+	display: none;
+}
+
+/* Scrollbars: the bar itself and the room it takes */
+body.hide-ui-scrollbars ::-webkit-scrollbar {
+	display: none;
+}
+
+body.hide-ui-scrollbars,
+body.hide-ui-scrollbars * {
+	scrollbar-width: none;
+}
+
+/* File explorer buttons: the row above the file list */
+body.hide-ui-file-explorer-buttons .workspace-leaf-content[data-type="file-explorer"] .nav-header {
+	display: none;
+}
+
+/* Search suggestions: the list that opens under a search field */
+body.hide-ui-search-suggestions .suggestion-container.mod-search-suggestion {
+	display: none;
+}
+
+/*
+ * Search match counts: the number next to each file in search results, and the
+ * counts in the backlinks and outgoing links panes, which are search results too.
+ * Tag counts in the tags pane stay.
+ */
+body.hide-ui-search-counts .search-result-file-title .tree-item-flair,
+body.hide-ui-search-counts .backlink-pane .tree-item-flair,
+body.hide-ui-search-counts .outgoing-link-pane .tree-item-flair {
+	display: none;
+}
+
+/* Instructions: the key hints under the quick switcher and other prompts */
+body.hide-ui-instructions .prompt-instructions {
+	display: none;
+}
+
+/* Properties in reading view */
+body.hide-ui-properties-reading .markdown-preview-view .metadata-container {
+	display: none;
+}
