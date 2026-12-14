@@ -17,7 +17,7 @@ Enable the pre-push hook once per clone so the check runs before every push:
 git config core.hooksPath .githooks
 ```
 
-The check is meant for one development machine: if `~/.config/obsidian-plugin/dev-host` exists and names another machine, the check and the hook stop. Without that file it runs anywhere.
+The check runs on any machine. One exception, for people who keep plugin work on a single machine: if `~/.config/obsidian-plugin/dev-host` (under `XDG_CONFIG_HOME` when set) exists, the check and the hook stop unless it names this machine.
 
 GitHub Actions is not in use for this repository. A pull request merges after `./scripts/check.sh` passed locally on its head commit; say so in the pull request.
 

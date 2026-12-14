@@ -45,7 +45,7 @@ You know your way around Obsidian and some parts of the window only take up room
 
 ## Get started
 
-1. Build the plugin: `npm ci && npm run build`.
+1. Clone this repository and build the plugin: `npm ci && npm run build`.
 2. Copy `main.js`, `manifest.json` and `styles.css` to `<your vault>/.obsidian/plugins/hide-ui/`.
 3. Turn on **Hide UI** under *Settings → Community plugins*. All seven parts are hidden; switch single ones back on under *Settings → Hide UI*.
 
@@ -54,7 +54,7 @@ You know your way around Obsidian and some parts of the window only take up room
 Each switch puts one class on the page, and the CSS rule for that class does the hiding. The plugin never touches the elements themselves, so there is nothing to keep in sync and nothing to clean up.
 
 - [How it works, and what each switch matches](docs/how-it-works.md)
-- [Development and screenshots](CONTRIBUTING.md)
+- [Development and images](CONTRIBUTING.md)
 
 ## Status and privacy
 

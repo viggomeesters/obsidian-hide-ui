@@ -6,7 +6,7 @@
     </linearGradient>
   </defs>
   <rect width="1280" height="640" fill="url(#bg)"/>
-  <g font-family="Inter, 'Liberation Sans', 'Noto Sans', Arial, sans-serif">
+  <g font-family="'Liberation Sans', Arial, Helvetica, sans-serif">
     <text x="72" y="196" font-size="17" font-weight="700" letter-spacing="3" fill="#7dd3fc">OBSIDIAN PLUGIN</text>
     <text x="68" y="290" font-size="92" font-weight="700" fill="#f4f6fa">Hide UI</text>
     <text font-size="31" fill="#b9c0cd">
@@ -15,7 +15,7 @@
     </text>
     <g font-size="16" fill="#8b93a3">
       <text x="72" y="452">Status bar · Scrollbars · File explorer buttons</text>
-      <text x="72" y="478">Search suggestions · Match counts · Key hints</text>
+      <text x="72" y="478">Search suggestions · Search match counts · Instructions</text>
       <text x="72" y="504">Properties in reading view</text>
     </g>
     <text x="652" y="62" font-size="14" font-weight="700" letter-spacing="2.5" fill="#8b93a3">BEFORE</text>

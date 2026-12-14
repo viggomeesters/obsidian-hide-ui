@@ -22,7 +22,7 @@ The script opens the note in reading view, captures the window at 1100 × 700 wi
 
 ## Hero
 
-`assets/hero.png` at the top of the README is a drawing, not a capture. Its source is `assets/hero.svg`; the text in it is the promise of the README, so change both together. Render it again with:
+`assets/hero.png` at the top of the README is a drawing, not a capture. Its source is `assets/hero.svg`; the text in it is the promise of the README, so change both together. The text is set in Liberation Sans; without that font the result differs. Render it again with:
 
 ```bash
 rsvg-convert -w 1280 -h 640 assets/hero.svg -o assets/hero.png
