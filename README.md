@@ -13,7 +13,7 @@
 
 <p align="center">The same note, before on the left and after on the right. Four of the seven parts show in this window: the row of buttons, the properties, the scrollbar and the status bar.</p>
 
-> Version 0.1.0, no release yet: install it from source (below). Tested on desktop (Linux, Obsidian 1.15.1).
+> Version 0.1.0, no release yet: install it from source (below). Needs Obsidian 1.15.1 or later; tested on desktop (Linux).
 
 ## See it
 
