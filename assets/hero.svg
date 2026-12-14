@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Hide UI. Hide the parts of Obsidian you do not use, one switch each.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12141a"/>
+      <stop offset="1" stop-color="#191d27"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g font-family="Inter, 'Liberation Sans', 'Noto Sans', Arial, sans-serif">
+    <text x="72" y="196" font-size="17" font-weight="700" letter-spacing="3" fill="#7dd3fc">OBSIDIAN PLUGIN</text>
+    <text x="68" y="290" font-size="92" font-weight="700" fill="#f4f6fa">Hide UI</text>
+    <text font-size="31" fill="#b9c0cd">
+      <tspan x="72" y="352">Hide the parts of Obsidian you</tspan>
+      <tspan x="72" y="394">do not use, one switch each.</tspan>
+    </text>
+    <g font-size="16" fill="#8b93a3">
+      <text x="72" y="452">Status bar · Scrollbars · File explorer buttons</text>
+      <text x="72" y="478">Search suggestions · Match counts · Key hints</text>
+      <text x="72" y="504">Properties in reading view</text>
+    </g>
+    <text x="652" y="62" font-size="14" font-weight="700" letter-spacing="2.5" fill="#8b93a3">BEFORE</text>
+    <text x="652" y="346" font-size="14" font-weight="700" letter-spacing="2.5" fill="#8b93a3">AFTER</text>
+  </g>
+  <g>
+    <g transform="translate(652,76)">
+    <rect width="560" height="236" rx="12" fill="#1e2027" stroke="#343844"/>
+    <path d="M12 0h126v236h-126a12 12 0 0 1-12-12v-212a12 12 0 0 1 12-12z" fill="#252830"/>
+    <line x1="138" y1="0" x2="138" y2="236" stroke="#343844"/>
+    <rect x="22" y="18" width="13" height="13" rx="3" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+    <rect x="43" y="18" width="13" height="13" rx="3" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+    <rect x="64" y="18" width="13" height="13" rx="3" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+    <rect x="85" y="18" width="13" height="13" rx="3" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+    <rect x="106" y="18" width="13" height="13" rx="3" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+    <rect x="22" y="52" width="70" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="74" width="54" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="96" width="82" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="118" width="62" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="140" width="74" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="162" width="48" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="184" width="66" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="24" width="190" height="14" rx="7" fill="#c9ced9"/>
+    <rect x="166" y="54" width="300" height="74" rx="8" fill="#7dd3fc" fill-opacity="0.10" stroke="#7dd3fc" stroke-opacity="0.55"/>
+    <rect x="180" y="68" width="46" height="7" rx="3.5" fill="#7dd3fc" fill-opacity="0.8"/>
+    <rect x="262" y="68" width="110" height="7" rx="3.5" fill="#7dd3fc" fill-opacity="0.45"/>
+    <rect x="180" y="88" width="38" height="7" rx="3.5" fill="#7dd3fc" fill-opacity="0.8"/>
+    <rect x="262" y="88" width="70" height="7" rx="3.5" fill="#7dd3fc" fill-opacity="0.45"/>
+    <rect x="180" y="108" width="54" height="7" rx="3.5" fill="#7dd3fc" fill-opacity="0.8"/>
+    <rect x="262" y="108" width="130" height="7" rx="3.5" fill="#7dd3fc" fill-opacity="0.45"/>
+    <rect x="166" y="146" width="340" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="166" width="356" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="186" width="300" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="547" y="14" width="6" height="70" rx="3" fill="#7dd3fc"/>
+    <rect x="448" y="210" width="112" height="26" fill="#252830" stroke="#343844"/>
+    <path d="M448 210h112v14a12 12 0 0 1-12 12h-100z" fill="#252830"/>
+    <rect x="462" y="219" width="44" height="7" rx="3.5" fill="#7dd3fc"/><rect x="514" y="219" width="30" height="7" rx="3.5" fill="#7dd3fc"/>
+    </g>
+    <g transform="translate(652,360)">
+    <rect width="560" height="236" rx="12" fill="#1e2027" stroke="#343844"/>
+    <path d="M12 0h126v236h-126a12 12 0 0 1-12-12v-212a12 12 0 0 1 12-12z" fill="#252830"/>
+    <line x1="138" y1="0" x2="138" y2="236" stroke="#343844"/>
+    <rect x="22" y="26" width="70" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="48" width="54" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="70" width="82" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="92" width="62" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="114" width="74" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="136" width="48" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="22" y="158" width="66" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="24" width="190" height="14" rx="7" fill="#c9ced9"/>
+    <rect x="166" y="58" width="340" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="78" width="356" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="98" width="300" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="118" width="348" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="138" width="322" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="158" width="352" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="178" width="280" height="8" rx="4" fill="#3a3f4b"/>
+    <rect x="166" y="198" width="336" height="8" rx="4" fill="#3a3f4b"/>
+    </g>
+  </g>
+</svg>

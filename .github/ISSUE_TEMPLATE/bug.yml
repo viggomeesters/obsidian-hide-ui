@@ -1,0 +1,23 @@
+name: Bug
+description: A part is not hidden, or something is hidden that should not be
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Which switch, what you expected and what you see instead. A screenshot helps; use a note without private content.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: Plugin version (Settings → Community plugins), Obsidian version and operating system.
+    validations:
+      required: true
+  - type: input
+    id: theme
+    attributes:
+      label: Theme and snippets
+      description: The theme you use and any CSS snippet or plugin that changes the interface.

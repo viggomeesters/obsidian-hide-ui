@@ -1,18 +1,23 @@
-# Hide UI
+<p align="center">
+  <img src="assets/hero.png" alt="Hide UI. Hide the parts of Obsidian you do not use, one switch each. A drawing of a window before and after: the button row, the properties, the scrollbar and the status bar are gone" width="100%">
+</p>
 
-Hide the status bar, scrollbars and other parts of the Obsidian interface you do not use, one switch each.
+<p align="center">
+  <a href="#get-started"><strong>Get started</strong></a> · <a href="docs/how-it-works.md">How it works</a> · <a href="LICENSE">MIT license</a>
+</p>
 
-![A note in reading view with the plugin on: no properties, no scrollbar, no status bar, and no row of buttons above the file list](docs/images/after-dark.png)
+<p align="center">
+  <img src="docs/images/before-dark.png" alt="Before: a note in reading view with properties at the top, a scrollbar, a status bar in the corner and a row of buttons above the file list" width="49%">
+  <img src="docs/images/after-dark.png" alt="After: the same window with the plugin on, showing only the file list and the note" width="49%">
+</p>
 
-> Version 0.1.0, not released yet: install it from source (below). Tested on desktop (Linux, Obsidian 1.15.1).
+<p align="center">The same note before and after. Four parts of this window step aside; the note stays.</p>
+
+> Version 0.1.0, no release yet: install it from source (below). Tested on desktop (Linux, Obsidian 1.15.1).
 
 ## See it
 
-![The same window with the plugin off: properties at the top of the note, a scrollbar, a status bar in the corner and a row of buttons above the file list](docs/images/before-dark.png)
-
-The same note with the plugin off. Turn it on and four things in this window step aside; the note stays.
-
-![The plugin on in the light colour scheme](docs/images/after-light.png)
+![The plugin on in the light colour scheme: the same clean window](docs/images/after-light.png)
 
 It hides, it does not restyle: your theme and colour scheme stay as they are.
 
@@ -57,4 +62,4 @@ Version 0.1.0 is the first version and has no release yet; see the [changelog](C
 
 No network access and no telemetry. The plugin reads and writes only its own seven settings.
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
+[Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [MIT license](LICENSE)

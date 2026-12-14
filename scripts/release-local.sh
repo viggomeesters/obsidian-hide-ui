@@ -1,5 +1,5 @@
 #!/bin/sh
-# Local release, for as long as GitHub Actions is unavailable on this account.
+# Local release: GitHub Actions is not in use for this repository.
 # Builds and publishes a release from a clean clone of origin/main:
 # check the version, run scripts/check.sh, tag, publish main.js, manifest.json,
 # styles.css and SHA256SUMS.txt, and read the release back.
@@ -80,7 +80,7 @@ printf '== Checksums\n'
 sha256 main.js manifest.json styles.css >"$work/SHA256SUMS.txt"
 cat "$work/SHA256SUMS.txt"
 {
-	printf '\n---\nBuilt from %s with `scripts/release-local.sh` on a clean clone (GitHub Actions unavailable). SHA-256:\n\n```text\n' "$sha"
+	printf '\n---\nBuilt from %s with `scripts/release-local.sh` on a clean clone (GitHub Actions is not in use). SHA-256:\n\n```text\n' "$sha"
 	cat "$work/SHA256SUMS.txt"
 	printf '```\n'
 } >>"$work/notes.md"
