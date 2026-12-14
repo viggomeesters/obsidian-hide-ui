@@ -46,8 +46,8 @@ You know your way around Obsidian and some parts of the window only take up room
 ## Get started
 
 1. Download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/viggomeesters/obsidian-hide-ui/releases/latest).
-2. Put the three files in `<your vault>/.obsidian/plugins/hide-ui/`.
-3. Turn on **Hide UI** under *Settings → Community plugins*. All seven parts are hidden; switch single ones back on under *Settings → Hide UI*.
+2. Make the folder `<your vault>/.obsidian/plugins/hide-ui/` and put the three files in it. `.obsidian` is a hidden folder.
+3. In *Settings → Community plugins*, turn on community plugins if they are off, reload the list of installed plugins and turn on **Hide UI**. All seven parts are hidden; switch single ones back on under *Settings → Hide UI*.
 
 The plugin is not in the community plugin list. To build it yourself: `npm ci && npm run build`.
 
