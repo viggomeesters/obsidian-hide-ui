@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#get-started"><strong>Get started</strong></a> · <a href="docs/how-it-works.md">How it works</a> · <a href="LICENSE">MIT license</a>
+  <a href="https://github.com/viggomeesters/obsidian-hide-ui/releases/latest"><strong>Download the latest release</strong></a> · <a href="#get-started">Get started</a> · <a href="docs/how-it-works.md">How it works</a> · <a href="LICENSE">MIT license</a>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">The same note, before on the left and after on the right. Four of the seven parts show in this window: the row of buttons, the properties, the scrollbar and the status bar.</p>
 
-> Version 0.1.0, no release yet: install it from source (below). Needs Obsidian 1.15.1 or later; tested on desktop (Linux).
+> Needs Obsidian 1.15.1 or later. Tested on desktop (Linux).
 
 ## See it
 
@@ -45,9 +45,11 @@ You know your way around Obsidian and some parts of the window only take up room
 
 ## Get started
 
-1. Clone this repository and build the plugin: `npm ci && npm run build`.
-2. Copy `main.js`, `manifest.json` and `styles.css` to `<your vault>/.obsidian/plugins/hide-ui/`.
-3. Turn on **Hide UI** under *Settings → Community plugins*. All seven parts are hidden; switch single ones back on under *Settings → Hide UI*.
+1. Download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/viggomeesters/obsidian-hide-ui/releases/latest).
+2. Make the folder `<your vault>/.obsidian/plugins/hide-ui/` and put the three files in it. `.obsidian` is a hidden folder.
+3. In *Settings → Community plugins*, turn on community plugins if they are off, reload the list of installed plugins and turn on **Hide UI**. All seven parts are hidden; switch single ones back on under *Settings → Hide UI*.
+
+The plugin is not in the community plugin list. To build it yourself: `npm ci && npm run build`.
 
 ## Under the hood
 
@@ -58,7 +60,7 @@ Each switch puts one class on the page, and the CSS rule for that class does the
 
 ## Status and privacy
 
-Version 0.1.0 is the first version and has no release yet; see the [changelog](CHANGELOG.md). Not tested on mobile. A plugin that shows a message in the status bar is hidden along with the bar.
+Version 0.1.0 is the first release; see the [changelog](CHANGELOG.md). Not tested on mobile. A plugin that shows a message in the status bar is hidden along with the bar.
 
 No network access and no telemetry. The plugin reads and writes only its own seven settings.
 
