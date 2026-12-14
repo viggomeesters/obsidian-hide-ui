@@ -1,0 +1,11 @@
+name: Idea
+description: Another part to hide, or a change to a switch
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like
+      description: The part of the interface, and where you see it. One part per issue.
+    validations:
+      required: true

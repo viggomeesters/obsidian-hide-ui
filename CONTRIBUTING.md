@@ -17,6 +17,8 @@ Enable the pre-push hook once per clone so the check runs before every push:
 git config core.hooksPath .githooks
 ```
 
+The check runs on any machine. One exception, for people who keep plugin work on a single machine: if `~/.config/obsidian-plugin/dev-host` (under `XDG_CONFIG_HOME` when set) exists, the check and the hook stop unless it names this machine.
+
 GitHub Actions is not in use for this repository. A pull request merges after `./scripts/check.sh` passed locally on its head commit; say so in the pull request.
 
 ## Rules
@@ -27,6 +29,8 @@ GitHub Actions is not in use for this repository. A pull request merges after `.
 - No runtime dependencies. UI text is English. No network access, no telemetry.
 - A new part needs a check in a real vault, in the dark and the light colour scheme: see [how it works](docs/how-it-works.md).
 
-## Screenshots
+## Images
 
-The images in `docs/images/` are real captures from a test vault with made-up notes; see [docs/screenshots.md](docs/screenshots.md) to make them again.
+The images in `docs/images/` are real captures from a test vault with made-up notes, and `assets/hero.png` is drawn from `assets/hero.svg`; see [docs/screenshots.md](docs/screenshots.md) to make them again.
+
+Be kind and stay on the subject: [code of conduct](CODE_OF_CONDUCT.md).
