@@ -11,7 +11,7 @@
   <img src="docs/images/after-dark.png" alt="After: the same window with the plugin on, showing only the file list and the note" width="49%">
 </p>
 
-<p align="center">The same note before and after. Four parts of this window step aside; the note stays.</p>
+<p align="center">The same note, before on the left and after on the right. Four of the seven parts show in this window: the row of buttons, the properties, the scrollbar and the status bar.</p>
 
 > Version 0.1.0, no release yet: install it from source (below). Tested on desktop (Linux, Obsidian 1.15.1).
 
