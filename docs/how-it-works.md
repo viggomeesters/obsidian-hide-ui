@@ -33,4 +33,4 @@ The seven switches hide the same parts as the seven Hider options for them, meas
 
 ## Checked against
 
-Obsidian 1.15.1 on Linux, with the default theme and with Minimal, in the dark and the light colour scheme. The class names above are Obsidian's own and may change in a later version; a part that shows up again after an update means its rule needs a new selector.
+Obsidian 1.15.1 on Linux, which is also the oldest version the plugin loads in (`minAppVersion`), with the default theme and with Minimal, in the dark and the light colour scheme. The class names above are Obsidian's own and may change in a later version; a part that shows up again after an update means its rule needs a new selector.
