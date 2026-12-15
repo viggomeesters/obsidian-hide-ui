@@ -19,4 +19,4 @@ Verify downloaded assets with `sha256sum -c SHA256SUMS.txt` (macOS: `shasum -a 2
 
 ## Community plugins
 
-Submitting to the community directory is a separate decision of the maintainer, after `./scripts/check.sh --release` is green and the id `hide-ui` is still free.
+The plugin is in the community directory as [Hide UI](https://community.obsidian.md/plugins/hide-ui), listed since 14 December 2026; the first submission is done. A later release needs no submission: Obsidian picks up a new release when the root `manifest.json` changes.
