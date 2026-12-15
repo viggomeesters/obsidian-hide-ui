@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/viggomeesters/obsidian-hide-ui/releases/latest"><strong>Download the latest release</strong></a> · <a href="#get-started">Get started</a> · <a href="docs/how-it-works.md">How it works</a> · <a href="LICENSE">MIT license</a>
+  <a href="https://community.obsidian.md/plugins/hide-ui"><strong>Get it in the Obsidian community directory</strong></a> · <a href="https://github.com/viggomeesters/obsidian-hide-ui/releases/latest">Download the latest release</a> · <a href="#get-started">Get started</a> · <a href="docs/how-it-works.md">How it works</a> · <a href="LICENSE">MIT license</a>
 </p>
 
 <p align="center">
